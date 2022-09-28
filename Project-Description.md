@@ -6,7 +6,7 @@ Pomysł:
 
 Problem: Wiele początkujących czy nawet już bardziej zaawansowanych programistów zmaga się z problemem, gdzie nie mają pomysłu na jakieś ciekawe projekty. Szukają czegoś jak codewars, ale z bardziej praktycznymi zadaniami(np Kodifaj Tasks).
 
-Moim pomysłem jest stworzenie platformy Frontlive-Projects, gdzie userzy mogliby wstawiać swoje własne pomysły na projekty po zatwierdzeniu oraz komentować i recenzować.
+Moim pomysłem jest stworzenie platformy Start-Coding, gdzie userzy mogliby wstawiać swoje własne pomysły na projekty po zatwierdzeniu oraz komentować i recenzować.
 
 Do każdego projektu osoby(po zalogowaniu Githubem) mogłyby linkować swoje rozwiązania by pomóc innym jakby utknęli w jakimś miejscu.
 
