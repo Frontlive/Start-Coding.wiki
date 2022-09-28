@@ -1,0 +1,5 @@
+
+Technologie:
+
+
+Pomysł:
