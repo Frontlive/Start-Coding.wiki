@@ -1,15 +1,15 @@
 
 Technologie:
 * Front:
-> NextJS + SSG/ISR+ISROD + SSR->panel usera lub SPA + layouts rfc beta + atomic design
+* NextJS + SSG/ISR+ISROD + SSR->panel usera lub SPA + layouts rfc beta + atomic design
 atomy/molekuły/organizmy -> reuzywalna czesc komponentów -> moja własna biblioteka komponentow
 pages/
   Homepage/
     ProjectsCarousel.tsx
     useProjectsCarousel.ts
     ProjectsCarousel.test.tsx
-> TypeScript
-> TCSS + Radix
+* TypeScript
+* TCSS + Radix
 > ContextAPI + useContextSelector
 > Jest + RTL
 > Apollo
@@ -47,6 +47,23 @@ Założenia MVP:
  - Profil:
 
  - Moich zadań:
+
+ - Dodawanie zadań:
+
+ - Zadanie:
+   * Tytuł
+   * Opis
+   * Link do designów(pref Figma)
+   * Avatar usera co dodał zadanie
+   * Komentarzy
+   * Zgłoś problem z zadaniem
+   * Gwiazdki jako ocena
+   * Sekcja z linkami do kodu
+   * Kategorie -> Junior, mid, senior
+
+ - Widok code-review:
+
+ - Poczekalnia zadań:
 
  - Admin:
  
