@@ -10,14 +10,15 @@ pages/
     ProjectsCarousel.test.tsx
 * TypeScript
 * TCSS + Radix
-> ContextAPI + useContextSelector
-> Jest + RTL
-> Apollo
+* ContextAPI + useContextSelector
+* Jest + RTL
+* Apollo
 
 * Back:
-> Yoga + GraphQL + Nexus
-> PostgreSQL
-> Jest + Supertest
+* Yoga + GraphQL + Nexus
+* PostgreSQL
+* Jest + Supertest
+* Prisma
 
 
 
@@ -45,8 +46,7 @@ Założenia MVP:
    > Liste komentarzy użytkowników
    > ...
  - Profil:
-
- - Moich zadań:
+   * Moich zadań
 
  - Dodawanie zadań:
 
@@ -64,6 +64,9 @@ Założenia MVP:
  - Widok code-review:
 
  - Poczekalnia zadań:
+
+ - Zadania: 
+   * bardziej zaawansowane kategorie i podkategorie
 
  - Admin:
  
