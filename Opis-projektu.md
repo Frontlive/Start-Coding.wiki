@@ -39,13 +39,13 @@ Projekty byłyby kategoryzowane nie na poziom trudności(NIE MA TRUDNYCH RZECZY!
 Oprócz tego sekcja Code-Review danego projektu
 
 Założenia MVP:
->Auth -> Github(w przyszlosci gitlab+bitbucket)
->Strony:
+- Auth -> Github(w przyszlosci gitlab+bitbucket)
+- Strony:
  - Homepage:
-   > Header -> logowanie + profil + Moje zadania + Dodaj zadanie
-   > Karuzelka zadań najnowszych(obrazek, tytuł, opis, stack, poziom trudnosci)
-   > Liste komentarzy użytkowników
-   > ...
+   * Header -> logowanie + profil + Moje zadania + Dodaj zadanie
+   * Karuzelka zadań najnowszych(obrazek, tytuł, opis, stack, poziom trudnosci)
+   * Liste komentarzy użytkowników
+   * ...
  - Profil:
    * Moich zadań
 
