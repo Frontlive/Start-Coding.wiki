@@ -1,4 +1,4 @@
-## Front: + SSG/ISR+ISROD + SSR->panel usera lub SPA + layouts rfc beta + atomic design atomy/molekuły/organizmy -> reuzywalna czesc komponentów -> moja własna biblioteka komponentow pages/ Homepage/ ProjectsCarousel.tsx useProjectsCarousel.ts ProjectsCarousel.test.tsx
+## Front: 
 
 * NextJS
 
