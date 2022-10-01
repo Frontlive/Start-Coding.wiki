@@ -7,6 +7,7 @@ Czyli podział folderu components na 3 podfoldery:
 1. Atoms
 2. Molecules
 3. Organisms
+
 Dzięki temu będziemy tworzyć naszą własne bibliotekę komponentów(jak np MUI). 
 
 W przypadku komponentów których jedynym przeznaczeniem jest bycie użytym na określonej podstronie, należy je umieścić w folderze 
