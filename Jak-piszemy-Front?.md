@@ -21,9 +21,7 @@ Zawsze priorytezujmy renderowanie statycznych stron(SSG) w połączeniu z ISR. W
 
 ## Testy, testy, testy
 
-Starajmy sie testować wszystko co ma sens. 
-
-Jeżeli test miałby zawierać to czy komponent **Label** bez żadnego ifa się renderuje to nie piszmy go. 
+Starajmy sie testować wszystko co ma sens(czyt:. jeżeli test miałby zawierać to czy komponent **Label** bez żadnego ifa się renderuje to nie piszmy go.). 
 
 Tej samej zasady trzymajmy się w przypadku hooków oraz utilsów.
 
