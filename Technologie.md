@@ -1,25 +1,27 @@
-Front:
+## Front: + SSG/ISR+ISROD + SSR->panel usera lub SPA + layouts rfc beta + atomic design atomy/molekuły/organizmy -> reuzywalna czesc komponentów -> moja własna biblioteka komponentow pages/ Homepage/ ProjectsCarousel.tsx useProjectsCarousel.ts ProjectsCarousel.test.tsx
 
-NextJS
+* NextJS
 
-TypeScript
+* TypeScript
 
-TCSS + Radix
+* TCSS + Radix
 
-ContextAPI + useContextSelector
+* ContextAPI + useContextSelector
 
-Jest + RTL
+* Jest + RTL
 
-Apollo
+* Apollo
 
-Back:
+## Back:
 
-Yoga + GraphQL + Nexus
+* Yoga + GraphQL + Nexus
 
-PostgreSQL
+* PostgreSQL
 
-Jest + Supertest
+* Jest + Supertest
 
-Prisma
+* Prisma
 
-Monorepo: Turborepo
+## Monorepo:
+
+* Turborepo
