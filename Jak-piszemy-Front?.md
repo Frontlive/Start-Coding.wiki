@@ -21,7 +21,12 @@ Zawsze priorytezujmy renderowanie statycznych stron(SSG) w połączeniu z ISR. W
 
 ## Testy, testy, testy
 
-Starajmy sie testować wszystko co ma sens. Jeżeli test miałby zawierać to czy komponent **Label** bez żadnego ifa się renderuje to nie piszmy go. Tej samej zasady trzymajmy się w przypadku hooków oraz utilsów.
+Starajmy sie testować wszystko co ma sens. 
+
+Jeżeli test miałby zawierać to czy komponent **Label** bez żadnego ifa się renderuje to nie piszmy go. 
+
+Tej samej zasady trzymajmy się w przypadku hooków oraz utilsów.
+
 Za to do każdego komponentu znajdującego się w naszej bibliotece należy dopisywać stories ze Storybooka, gdzie title będzie zaczynało się od nazwy folderu w którym znajduje się komponent.
 
 
