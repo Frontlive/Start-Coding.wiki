@@ -10,8 +10,7 @@ Czyli podział folderu components na 3 podfoldery:
 
 Dzięki temu będziemy tworzyć naszą własne bibliotekę komponentów(jak np MUI). 
 
-W przypadku komponentów których jedynym przeznaczeniem jest bycie użytym na określonej podstronie, należy je umieścić w folderze 
-components> pages/nazwaPage'a/
+W przypadku reszty komponentów, które nie pasuja konceptem do biblioteki, wydzielamy je do określonych modułów.
 
 **WAŻNE!** Każdy test, typy, utils czy stories starajmy się trzymać jak najbliżej komponentu, który go używa.
 
