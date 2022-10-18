@@ -10,6 +10,12 @@
    * Moich zadań
 
  - Dodawanie zadań:
+   * Tytuł
+   * Opis
+   * Link do designów(pref Figma)
+   * Miniaturka zadania(może być ich więcej niż 1)
+   * Wybór kategorii zadania: Crypto, ecommerce, medycyna itp
+   * Wybór poziomu trudności
 
  - Zadanie:
    * Tytuł
