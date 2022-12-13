@@ -1,4 +1,7 @@
 # Założenia MVP:
+
+Miro Event Storming: https://miro.com/app/board/uXjVPAmrhwU=/?share_link_id=957523010007
+
 - Auth -> Github(w przyszlosci gitlab+bitbucket)
 - Strony:
  - Homepage:
