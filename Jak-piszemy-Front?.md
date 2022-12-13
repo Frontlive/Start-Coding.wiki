@@ -8,6 +8,9 @@ Czyli podział folderu components na 3 podfoldery:
 2. Molecules
 3. Organisms
 
+Należy pamiętać, żeby grupować komponenty! np XHeader, XFooter, XBody jako atomy powinny byc w folderze atoms/X
+Organizmy, które są specyficzne dla określonego page'a nalezy umieszczac w folderze nazwanym jako dana strona.
+
 Link do figmy zawierający wybrane klasy bądź wartości z Tailwinda: https://www.figma.com/file/IDMjaxw9tU2aYWJuN16EIF/Design-System?node-id=0%3A1
 
 **WAŻNE!** Każdy test, typy, utils czy stories starajmy się trzymać jak najbliżej komponentu, który go używa.
