@@ -8,6 +8,8 @@ Czyli podział folderu components na 3 podfoldery:
 2. Molecules
 3. Organisms
 
+Taką samą strukturę prezentujemy w packages/ui. Jest to miejsce gdzie będziemy wrzucać praktycznie wszystkie atomy/molecuły/organimzy, które są reuzywalne w całej aplikacji np: Button lub Text
+
 Należy pamiętać, żeby grupować komponenty! np XHeader, XFooter, XBody jako atomy powinny byc w folderze atoms/X
 Organizmy, które są specyficzne dla określonego page'a nalezy umieszczac w folderze nazwanym jako dana strona.
 
